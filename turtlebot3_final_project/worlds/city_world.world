@@ -1,0 +1,55 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="city_world">
+
+    <physics name="default_physics" type="ode">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+    </physics>
+
+    <include><uri>model://sun</uri></include>
+    <include><uri>model://ground_plane</uri></include>
+
+    <!-- City parameters (conceptually):
+         - road spacing ~ 8m
+         - building footprint 5x5m
+         - roads ~ 3m wide between buildings
+    -->
+
+    <!-- Row y = -16 -->
+    <model name="b_1"><static>true</static><pose>-16 -16 1.51 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 3</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 3</size></box></geometry></visual></link></model>
+    <model name="b_2"><static>true</static><pose>-8  -16 2.01 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 4</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 4</size></box></geometry></visual></link></model>
+    <model name="b_3"><static>true</static><pose>0   -16 2.51 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 5</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 5</size></box></geometry></visual></link></model>
+    <model name="b_4"><static>true</static><pose>8   -16 2.01 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 4</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 4</size></box></geometry></visual></link></model>
+    <model name="b_5"><static>true</static><pose>16  -16 1.51 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 3</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 3</size></box></geometry></visual></link></model>
+
+    <!-- Row y = -8 -->
+    <model name="b_6"><static>true</static><pose>-16 -8  2.01 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 4</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 4</size></box></geometry></visual></link></model>
+    <model name="b_7"><static>true</static><pose>-8  -8  3.01 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 6</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 6</size></box></geometry></visual></link></model>
+    <model name="b_8"><static>true</static><pose>0   -8  2.51 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 5</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 5</size></box></geometry></visual></link></model>
+    <model name="b_9"><static>true</static><pose>8   -8  3.01 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 6</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 6</size></box></geometry></visual></link></model>
+    <model name="b_10"><static>true</static><pose>16  -8  2.01 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 4</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 4</size></box></geometry></visual></link></model>
+
+    <!-- Row y = 0 -->
+    <model name="b_11"><static>true</static><pose>-16 0  2.51 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 5</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 5</size></box></geometry></visual></link></model>
+    <model name="b_12"><static>true</static><pose>-8  0  2.01 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 4</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 4</size></box></geometry></visual></link></model>
+    <model name="b_13"><static>true</static><pose>0   0  3.51 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 7</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 7</size></box></geometry></visual></link></model>
+    <model name="b_14"><static>true</static><pose>8   0  2.01 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 4</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 4</size></box></geometry></visual></link></model>
+    <model name="b_15"><static>true</static><pose>16  0  2.51 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 5</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 5</size></box></geometry></visual></link></model>
+
+    <!-- Row y = 8 -->
+    <model name="b_16"><static>true</static><pose>-16 8  2.01 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 4</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 4</size></box></geometry></visual></link></model>
+    <model name="b_17"><static>true</static><pose>-8  8  3.01 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 6</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 6</size></box></geometry></visual></link></model>
+    <model name="b_18"><static>true</static><pose>0   8  2.51 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 5</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 5</size></box></geometry></visual></link></model>
+    <model name="b_19"><static>true</static><pose>8   8  3.01 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 6</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 6</size></box></geometry></visual></link></model>
+    <model name="b_20"><static>true</static><pose>16  8  2.01 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 4</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 4</size></box></geometry></visual></link></model>
+
+    <!-- Row y = 16 -->
+    <model name="b_21"><static>true</static><pose>-16 16 1.51 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 3</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 3</size></box></geometry></visual></link></model>
+    <model name="b_22"><static>true</static><pose>-8  16 2.01 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 4</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 4</size></box></geometry></visual></link></model>
+    <model name="b_23"><static>true</static><pose>0   16 2.51 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 5</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 5</size></box></geometry></visual></link></model>
+    <model name="b_24"><static>true</static><pose>8   16 2.01 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 4</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 4</size></box></geometry></visual></link></model>
+    <model name="b_25"><static>true</static><pose>16  16 1.51 0 0 0</pose><link name="l"><collision name="c"><geometry><box><size>5 5 3</size></box></geometry></collision><visual name="v"><geometry><box><size>5 5 3</size></box></geometry></visual></link></model>
+
+  </world>
+</sdf>
