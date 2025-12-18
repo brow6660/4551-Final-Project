@@ -1,0 +1,77 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+
+Visualization Manager:
+  Class: ""
+  Name: root
+  Global Options:
+    Fixed Frame: map
+    Background Color: [0.0, 0.0, 0.0]
+    Frame Rate: 30
+
+  Displays:
+    - Name: RobotModel
+      Class: rviz_default_plugins/RobotModel
+      Enabled: true
+      Robot Description: robot_description
+      TF Prefix: ''
+      Update Interval: 0.0
+      Color Scheme: Standard
+      Alpha: 1.0
+      Show Visual: true
+      Show Collision: false
+      Links:
+        All: true
+      Joints:
+        All: true
+      Robot Description Source: From ROS Parameter
+
+    - Name: Map
+      Class: rviz_default_plugins/Map
+      Enabled: true
+      Topic: /map
+      Color Scheme: map
+      Alpha: 1.0
+      Draw Under: false
+      Use Invert Rainbow: false
+
+    - Name: LaserScan
+      Class: rviz_default_plugins/LaserScan
+      Enabled: true
+      Topic: /scan
+      Queue Size: 10
+      Color: [255, 0, 0]
+      Size (m): 0.1
+
+    - Name: Global Path
+      Class: rviz_default_plugins/Path
+      Enabled: true
+      Topic: /plan
+      Color: [0, 255, 0]
+      Alpha: 1.0
+      Line Width: 0.05
+      Queue Size: 1
+
+    - Name: Local Path
+      Class: rviz_default_plugins/Path
+      Enabled: true
+      Topic: /local_plan
+      Color: [0, 0, 255]
+      Alpha: 1.0
+      Line Width: 0.05
+      Queue Size: 1
+
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Name: Orbit
+      Focal Point: [0, 0, 0]
+      Distance: 5
+      Pitch: 0.785398  # 45 degrees
+      Yaw: 0
+      Target Frame: base_link  # <-- follow the robot
+      Orbit Around Object: true
+      Elevation Mode: Absolute
